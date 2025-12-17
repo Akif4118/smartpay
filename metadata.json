@@ -1,0 +1,7 @@
+{
+  "name": "SmartPay - Subscription Tracker",
+  "description": "A modern, high-performance subscription tracking application with intelligent insights, featuring a sleek dark theme, detailed billing analytics, and calendar integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
